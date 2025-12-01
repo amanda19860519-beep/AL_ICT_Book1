@@ -1,0 +1,5 @@
+{
+  "name": "CS Concept Master",
+  "description": "An interactive learning application for Computer Science concepts featuring flashcards, quizzes, and an AI tutor powered by Gemini.",
+  "requestFramePermissions": []
+}
